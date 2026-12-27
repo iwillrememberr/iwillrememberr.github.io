@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I Will Remember: save links, screenshots and notes, find them by meaning</title>
+<meta name="description" content="Save anything from any app and find it later by meaning. Everything stays private on your phone.">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+:root {
+  --bg: #FAF8F5; --surface: #FFFFFF; --surface-alt: #F3EFE6; --border: #E6E1D6;
+  --text: #18181B; --text-2: #57534E; --accent: #D95D39; --ai: #2A7B6F;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E1014; --surface: #171A21; --surface-alt: #1F242D; --border: #262B36;
+    --text: #F4F2ED; --text-2: #A1A1AA; --accent: #F0714A; --ai: #38B2AC;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; overflow-wrap: anywhere;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 56px; }
+header.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header.brand a { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.emblem { width: 40px; height: 40px; flex: none; }
+.brand-name { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 12px; }
+h2 { font-size: 19px; margin: 0 0 6px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 18px; color: var(--text-2); margin-bottom: 28px; }
+.muted { color: var(--text-2); font-size: 14px; }
+a { color: var(--accent); font-weight: 600; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 20px; margin-bottom: 16px;
+}
+.features { display: grid; gap: 12px; margin-bottom: 28px; }
+.feature {
+  background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent);
+  border-radius: 14px; padding: 16px 18px;
+}
+.feature h2 { font-size: 17px; }
+.feature p { color: var(--text-2); margin: 0; }
+.policy section + section { border-top: 1px solid var(--border); padding-top: 16px; margin-top: 16px; }
+.policy p { color: var(--text-2); margin: 0; }
+footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); }
+footer nav { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main>
+<header class="brand">
+  <a href="./"><svg class="emblem" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+  <path d="M28 18 H76 L92 34 V102 L60 82 L28 102 Z" fill="#D95D39"/>
+  <path d="M76 18 V34 H92 Z" fill="#9E3B1E"/>
+  <path d="M54 36 Q54 48 66 48 Q54 48 54 60 Q54 48 42 48 Q54 48 54 36 Z" fill="#FAF8F5"/>
+</svg><span class="brand-name">I Will Remember</span></a>
+</header>
+<h1>Save it now. Find it when you need it.</h1>
+<p class="lead">I Will Remember keeps the links, posts, screenshots and notes you want to come back to, and finds them again by meaning. Everything is processed on your phone.</p>
+<div class="features">
+  <div class="feature"><h2>Save from any app</h2><p>Share a link, post, video or screenshot to I Will Remember from Instagram, YouTube, your browser or your gallery. It is saved instantly, without opening the app.</p></div>
+  <div class="feature"><h2>Screenshots you can search</h2><p>Text inside your screenshots is read on your phone, and photos are recognized too, so you can find them later by what they show.</p></div>
+  <div class="feature"><h2>Find things by meaning</h2><p>Search for &quot;quick dinner ideas&quot; and find that recipe reel, even if those words were never in it. Search works offline.</p></div>
+  <div class="feature"><h2>Sorted for you</h2><p>Every item is put in a category and tagged automatically. Recipes get checkable ingredient lists, places get a Maps button.</p></div>
+  <div class="feature"><h2>Private by design</h2><p>Your library stays on your phone. No account, no server, no ads, no tracking. The developer cannot see anything you save.</p></div>
+  <div class="feature"><h2>Optional encrypted backup</h2><p>Back up to a hidden folder in your own Google Drive, encrypted with a passphrase only you know.</p></div>
+</div>
+<div class="card">
+  <h2>Delete your data</h2>
+  <p class="muted">Open the app and go to Settings, then Delete All App Data &amp; Google Drive Backup. This permanently removes your library, screenshots, keys and your Drive backup. Uninstalling the app also removes everything on the phone.</p>
+</div>
+<div class="card">
+  <h2>Contact</h2>
+  <p class="muted">Questions, feedback or problems: <a href="mailto:iwillremember24@gmail.com">iwillremember24@gmail.com</a>. You can also use Settings, then Report a bug, inside the app.</p>
+</div>
+<footer>
+  <nav>
+    <a href="./">Home</a>
+    <a href="privacy/">Privacy policy</a>
+    <a href="mailto:iwillremember24@gmail.com">iwillremember24@gmail.com</a>
+  </nav>
+  <p class="muted">I Will Remember is an on-device app. It has no servers, no accounts and no ads.</p>
+</footer>
+</main>
+</body>
+</html>
